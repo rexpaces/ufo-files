@@ -1,0 +1,283 @@
+/* Newspaper-style CSS for UFO Files */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+  border-bottom: 3px solid var(--border);
+  background: var(--bg);
+}
+
+.title {
+  font-family: 'Georgia', 'Garamond', serif;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0;
+  color: var(--text-h);
+}
+
+.dark-mode-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.dark-mode-btn:hover {
+  background: var(--hover-bg);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 12px;
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.sort-btn {
+  padding: 10px 16px;
+  font-family: 'Georgia', serif;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  background: var(--btn-bg);
+  color: var(--text);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.sort-btn:hover {
+  background: var(--hover-bg);
+  border-color: var(--text);
+}
+
+.sort-btn.active {
+  background: var(--text);
+  color: var(--bg);
+  font-weight: bold;
+}
+
+/* Main content */
+.content {
+  flex: 1;
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  color: var(--text-light);
+}
+
+.documents {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.document-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  border-radius: 4px;
+  box-shadow: 0 2px 4px var(--shadow-color);
+  transition: box-shadow 0.3s;
+}
+
+.document-card:hover {
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.date-header {
+  font-family: 'Georgia', serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--date-color);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  letter-spacing: 1px;
+}
+
+/* Markdown styling */
+.document-card h1 {
+  font-family: 'Georgia', 'Garamond', serif;
+  font-size: 28px;
+  margin: 0 0 16px 0;
+  color: var(--text-h);
+  font-weight: bold;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 12px;
+}
+
+.document-card h2 {
+  font-family: 'Georgia', serif;
+  font-size: 20px;
+  margin: 24px 0 12px 0;
+  color: var(--text-h);
+  font-weight: bold;
+}
+
+.document-card p {
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 12px 0;
+  color: var(--text);
+}
+
+.document-card ul,
+.document-card ol {
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 12px 0;
+  padding-left: 24px;
+  color: var(--text);
+}
+
+.document-card li {
+  margin: 8px 0;
+}
+
+.document-card em {
+  font-style: italic;
+  color: var(--text-light);
+}
+
+.document-card code {
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.document-card blockquote {
+  margin: 16px 0;
+  padding-left: 16px;
+  border-left: 4px solid var(--border);
+  font-style: italic;
+  color: var(--text-light);
+}
+
+/* Document metadata */
+.document-meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-family: 'Georgia', serif;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.date {
+  font-weight: bold;
+  color: var(--date-color);
+}
+
+.filename {
+  word-break: break-word;
+}
+
+/* Footer */
+.footer {
+  border-top: 3px solid var(--border);
+  padding: 40px;
+  background: var(--bg);
+}
+
+/* Dark mode */
+:root {
+  --bg: #faf8f3;
+  --card-bg: #ffffff;
+  --text: #333;
+  --text-h: #000;
+  --text-light: #666;
+  --border: #d0c8c0;
+  --btn-bg: #f0e8e0;
+  --hover-bg: #e8dfd0;
+  --code-bg: #ede8e0;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --date-color: #a52a2a;
+}
+
+:root.dark {
+  --bg: #1a1a1a;
+  --card-bg: #2a2a2a;
+  --text: #e0e0e0;
+  --text-h: #fff;
+  --text-light: #a0a0a0;
+  --border: #444;
+  --btn-bg: #333;
+  --hover-bg: #444;
+  --code-bg: #2a2a2a;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --date-color: #ff6b6b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+
+  .controls {
+    padding: 16px 20px;
+    flex-wrap: wrap;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .document-card {
+    padding: 20px;
+  }
+
+  .document-card h1 {
+    font-size: 22px;
+  }
+
+  .document-card h2 {
+    font-size: 18px;
+  }
+
+  .document-card p,
+  .document-card ul,
+  .document-card ol {
+    font-size: 15px;
+  }
+}
