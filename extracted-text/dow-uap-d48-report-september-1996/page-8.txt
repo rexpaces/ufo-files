@@ -1,0 +1,58 @@
+Figure 31. LLV1 Simulation Results with Best-Fit Shaping Constants.
+Figure 32. f-Ratios for Ranges from 1 to 25 Miles ...
+Figure 33. Percentage of Impacts Between Flight Line and Any Radial
+Figure 34. Percentage of Impacts in 5-Degree Sectors...
+Figure 35. Exponential Weights for Fading-Memory Filters
+Figure 36. Recursive Filter Factor for Last Data Point
+Figure 37, Atlas Launch Summary
+Figure 38. Delta Launch Summary
+Figure 39. Titan Launch Summary
+Figure 40. Thor Launch Summary
+Table of Tables
+Table 1. Effects of Mode-5 Shaping Constant A on Atlas IIA Risks.
+Table 2. Predicted Failure Probabilities for Representative Configurations.
+Table 3. Predicted Failure Probabilities for All Configurations.
+Table 4. Comparison of Weighting Percentages
+Table 5. Filter Factor Influence on Weighting Percentages.
+Table 6. Failure Probabilities for Atlas, Delta, and Titan
+Table 7. Number of Atlas Failures - All Configurations (532 Flights)..
+Table 8. Number of Delta Failures - All Configurations (232 Flights)..
+Table 9. Number of Titan Failures - All Configurations (337 Flights).
+Table 10. Number of Eastern-Range Thor Failures (85 Flights).
+Table 11. Number of Failures for All Vehicles (1186 Flights).
+Table 12. Date of Most Recent Failure ..........
+Table 13. Percentage Weighting for Sample of 1186 Launches ..
+Table 14. Response-Mode Occurrence Percentages
+Table 15. Recommended Response-Mode Percentages for Flight Phases 0 - 2
+Table 16. Recommended Response-Mode Percentages for Flight Phases 0 - 1
+Table 17. Absolute Failure Probabilities for Response Modes 1 - 5
+Table 18. Percent of Response Modes 3 and 4 That Tumble
+9/10/96
+71
+86
+..87
+88
+93
+94
+.. 102
+.. 135
+. 148
+..164
+10
+17
+18
+19
+.24
+.25
+25
+.25
+25
+.26
+26
+.27
+.27
+28
+29
+29
+.30
+RTI

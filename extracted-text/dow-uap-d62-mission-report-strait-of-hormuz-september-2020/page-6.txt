@@ -1,0 +1,42 @@
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 22 January 2026
+• Time Off Station DTG: 161923:00ZSEP20
+• Total Time On Station: 20 hours 10 minutes
+GUARDCALL
+• GUARDCALL DTG: 160408:00ZSEP20
+• Aircraft Callsign: 1.48
+• Ground Station Callsign: IRANIAN AIR DEFENSE
+• Aircraft Location: 40RCP7414a941.4al
+• Aircraft Heading: 360T
+• Aircraft Altitude: FL180
+• Aircraft Airspeed: -
+• Number of Calls Noted from the Same Agency: 1
+• Guardcall Tone: DIRECTIVE
+GENTEXT/GUARDCALL
+• Gentext: l
+AT 0408Z, 14a WAS HAILED ON GUARD 14g /FREQ BY IRANIAN AIR
+DEFENSE. STANDARD ORDERS GIVEN. 14a RESPONDED WITH THE STANDARD
+RESPONSE. NO IMPACT TO MISSION
+GUARDCALL
+• GUARDCALL DTG: 160421:00ZSEP20
+• Aircraft Callsign:
+1.4a
+• Ground Station Callsign: IRANIAN AIR DEFENSE
+• Aircraft Location: 40RCP761.4a961.4a
+• Aircraft Heading: 010M
+• Aircraft Altitude: FL180
+• Aircraft Airspeed: -
+• Number of Calls Noted from the Same Agency: 1
+• Guardcall Tone: DIRECTIVE
+GENTEXT/GUARDCALL
+ENSE STANDARD ORDERS AS AN ROUTE TARAN ARR
+RESPONSE. NO IMPACT TO MISSION
+GUARDCALL
+• GUARDCALL DTG: 161141:00ZSEP20
+• Aircraft Callsign: |
+1.48
+USCENTCOM MDR 26-0019
+3.5c, (b)(G)
+Approved for Release to AARO
+01/26/26 006

@@ -1,0 +1,146 @@
+VANDENBERG LAUNCHER STATUS AND HISTORY
+LAUNCH FACILITY
+LF 00-05
+Silo (hard)
+LF 00-06
+1980
+Silo (hard)
+PLC-C
+589
+(soft)
+ACCEPTANCE DATE
+BY AIR FORCE
+1 Nov 6I
+DATE OF FIRST
+LAUNCH
+10 Dec 62
+LF 00-07
+Silo (hard)
+SLC-4E
+(soft)
+1981
+715
+SLC- 4W
+(soft)
+738
+4300 C
+(soft)
+1681
+LF 00-08
+Silo (hard)
+LF 00-09
+Silo (hard)
+LF 00-21
+Silo (hard)
+1986
+1993
+1962
+28 Dec 61
+30 Mar 62*
+3 Apr 62
+6 Nov 62
+6 Nov 62
+24 Apr 63
+18 Mar 63
+15 Jan 64
+3 Aug 64
+11 Apr 63
+29 Jun 71
+24 May 63
+14 Aug 64
+13 Jul 63
+17 Dec 63
+26 Sep 63
+29 Jun 64
+18 Aug 65
+PRESENT
+STATUS
+Active
+Active
+Inactive
+Active
+Active
+Active
+Decommis-
+sioned &
+stripped
+Active
+Active
+Active
+ORIGINAL
+PURPOSE
+IN I
+ICBM
+MN I
+ICBM
+PROBE
+VEHICLES
+Space
+MM I
+ICBM
+ATLAS
+AGENA
+Space
+ATLAS
+AGENA
+Space
+SCOUT JR
+Space
+MM I
+ICBM
+MM I
+ICBM
+MM II
+ICBM
+CURRENT OR
+(LAST) USE
+MN
+Training
+(Space Probes)
+AM IT
+TITAN IIID
+TITAN 34D
+Space
+TITAN IIIB
+Spaci
+(SCRAMJET)
+(Space)
+MM III
+IM II:
+(MM III)
+(RGD)
+FORMER
+DESIGNATION
+394 A-4
+394 A-5
+PALC-C
+394 A-6
+PALC-2-4
+PALC-2-3
+279L
+394 A-7
+(394 A-8)
+(Proposed)
+394 B-
+ropose
+*Transferred from National Aeronautics and Space Administration (NASA) to USAF Vandenberg AFB, 16 August 1965.
+(1STRAD/HO - Max: 83)2217
+REMARKS
+NS-133AM
+Last launch - 26 Oct 76
+NS-133A (MM I Model B
+Non-Standard Launch Techniques
+Not used originally because of its
+potential interference with nearby
+PALC-D (SLC-5) .
+IS-133AM/SSAS, Wing I
+Software Status Authentication Sys
+First Titan IIIB launch 29 Jul 66
+FIRST SAC SPACE LAUNCH - a Scout Jr
+Support 130) - ast lau Sh- 10 Jan 67
+NS-133AM/CDB, Wings III &1
+Command Data Buffer
+NS-133AM/CDB, Wings III & '
+Command Data Buffer
+WS-133B/CDB (Last launch-27 Mar 80)
+Command Data Buffer

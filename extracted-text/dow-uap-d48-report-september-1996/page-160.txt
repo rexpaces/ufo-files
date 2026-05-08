@@ -1,0 +1,128 @@
+No.
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+SV
+BEAR HUG
+CARD DECK
+SV: LES-2
+FRONT SIGHT
+SV: GEMINI GT-4
+GOLD FISH
+SV: DUMMY PAYLOAD
+BUSY BEE
+9/10/96
+/Vehicle
+Response
+Mode
+4
+4
+5
+4
+4
+Flight
+Phase
+2
+1
+2
+2
+2.5
+|| (N-23)
+[LI (N-25)
+4T
+1
+2800000000000000000
+II (N-29)
+II (N-28)
+|II (N-31)
+II (N-26)
+Ш (N-32)
+WI (N-30)
+II (N-33)
+III (G-1)
+|Ш (N-34)
+¡|| (B-28)
+III (B-9)
+II (B-7)
+II (B-1)
+Ш (B-32)
+4
+4
+1
+2
+2
+II (G-2)
+II (G-3)
+Ш (B-60)
+| (B-45)
+II (B-54)
+||IIA (65-214)/Trans.
+III (B-51)
+II (G-4)
+IШI (B-22)
+IIIC (65-215)/Trans.
+III (B-30)
+4
+4
+0
+0
+0
+0
+4
+1
+2.5
+151
+RTI

@@ -1,0 +1,73 @@
+05 20 08 23
+05 20 09 25
+05 20 09 30
+05 20 09 34.
+:
+05 20 10 00
+05 20 10 06
+05 20 10 52
+05 20 10 59
+05 20 11 03
+05 20 11 32
+05 20 11 37
+05 20 11 39
+05 20 11 56
+05 20 11 59
+05 20 12 01
+05 20 12 08
+05 20 12 11
+05 20 12 14
+)
+CC
+IMP- IM
+cC
+IMP-IM
+cc
+LMP-LM
+• IMP-IM
+CC
+CDR-LM
+cC
+LMP-LM
+CC
+CDR-LM
+IMP-IM
+CC
+CDR-IM
+CDR-IM
+cc
+Tape 90/9
+Page 748
+Clipper, Houston. We'll give that data a good
+evaluation before we do anything with it.
+Houston, Intrepid.
+Intrepid, Houston. GO.
+Got sort of an interesting thing going on AGS
+right now. I didn't notice earlier, but it ma:
+just be because the lights are brighter now.
+I'm getting an all 8's flash on both the address
+and the information registers at about one-
+fifth the brilliance of the normal numbers. And
+a - It's pulsing every second.
+Roger, Al.
+If I turn down the illumination level just a
+little bit, it's not noticeable.
+Hello, Houston; Intrepid. You ready for my RCS
+hot fire?
+Intrepid, Houston. Roger. Fire away.
+Okay.
+Intrepid, Houston.
+Go.
+Roger, Al. Fredo is here. He and I have both
+seen that phenomena on your DEDA during testing
+of most all the spacecrafts up at Bethpage, and
+That's what we've been talking about, but we
+thought we'd just touch in on it.
+pen you go to your 7011 rate, r011 left, pitch
+Roger. I think TR's got a workup on this
+problem.
+Okay?
+Here you go, Houston, with roll, pitch, and
+Ruger, Pete.
+)
+)

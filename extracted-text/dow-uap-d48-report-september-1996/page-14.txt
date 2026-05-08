@@ -1,0 +1,7 @@
+It is obvious from the response-mode definitions in Appendix A that none of the described
+vehicle failures can be considered as a Mode 1, 2, or 3 response, or a Mode-4 on-trajectory
+failure.* Except possibly for (2), it also seems apparent that none can be modeled as either a
+rapid tumble or a slow turn.
+9/10/96
+5
+RTI

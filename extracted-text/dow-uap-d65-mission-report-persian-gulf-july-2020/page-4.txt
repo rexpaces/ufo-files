@@ -1,0 +1,54 @@
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 16 March 2026
+FOUO / Privacy Act applies
+• Data Link: -
+• Gentext: -
+Timeline
+On Station
+• Time On Station DTG: 160504:00ZJUL20
+• Callsign:
+1.4a
+• JTAR Number: -
+• Killbox (Location): -
+• Mission Type: AREC
+• JTAC Callsign: -
+• Gentext/Additional Details: -
+• Did not Arrive On Station:
+ISR
+• Time-on Station DTG: 160552:00ZJUL20
+• Time-off Station DTG: 170012:00ZJUL20
+• Aircraft Callsign:
+1.4a
+• Msn Type: AREC
+• Primary Sensor: ANDAS4
+• Sensors Available: AHIGMESH
+• Tasking Type: PLANNED
+• Tasking or Request Number (JTAR#, AEM#, PRI#, or TICH): -
+• BE Number (if NTISR): -
+• Tasked Start Point: 39RVN74(1)1481)14a
+• Activity Description: ISR
+• FMV or Image File Name (INTISR): -
+GENTEXTASR
+• Gentext:
+1.4a
+COORDINATED WITH NAVENT 24 HOURS PRIOR
+TO TAKE OFF. PRECOORD WAS SATISFACTORY, AT 05522, 1.4a ARRIVED ON STATION ISO
+NAVENT TO OPERATION
+(bl11.4a TO CONDUCT SCANS FOR IDENTIFIED
+1.4a, 1.4g
+VESSELS TO ESTABLISH PATTERN OF LIFE, UAS ACTIVITY AND
+CHARACTERIZE ACTIVITY OUTSIDE OF PORTS. FROM 0552Z TO 00122
+CONDUCTED
+1.4a
+SCANS IAW THE TARGET DECK IN THE ARABIAN GULF (AG). AT 0615,
+ECEIVED A
+GUARD CALL. SEE GUARD CALL LINE 1. AT 0645Z, 1.4a OBSERVED 1X PROB NASER WAP.
+AT 19322,
+1,4a OBSERVED 1X PROB SAFIR KISH IVO 39RUN64[11)211)4EACING EAST. AT
+214021,44
+PBSERVED IX POSS HOUDONG AND IX POSS NASER DOCKED AT BUSHEHR
+3.5c. (hy(6)l
+USCENTCOM MDR 26-0028
+Approved for Release to AARO - FOUO / PA applies
+03/16/26 000004

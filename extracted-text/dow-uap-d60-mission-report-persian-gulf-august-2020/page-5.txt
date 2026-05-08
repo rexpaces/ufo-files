@@ -1,0 +1,42 @@
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 20 March 2026
+• Observed Activity Description: TRANSITTING
+• Method of Observation: FMV
+GENTEXT/OBSERVATION
+• Gentext: (04WBE) AT 0726Z, 1.4a OBSERVED 1X UAP IVO 39RWL081.4a521.4al NO IMPACT
+TO MISSION.
+WEATHER
+• Weather: WEATHER WAS NOT A FACTOR
+Takeoff
+• Callsign:
+1.4a
+• Number of Aircraft: 1
+• Asset Type (Aircraft): 1.4a, 1.4g
+• Aircraft Tail Number(s): [1.4a, 1.49
+• Takeoff Location (ICAO Code): OKAS
+• Takeoff Time DTG: 080337:00ZAUG20
+• Mode 3 (IFF Codes): -
+• Gentext/Additional Details: -
+• Mission Canceled:
+On Station
+• Time On Station DTG: 080359:00ZAUG20
+• Callsign: L
+1.48
+• JTAR Number: -
+• Killbox (Location): -
+• Mission Type: AREC
+• JTAC Callsign: -
+• Gentext/Additional Details: -
+• Did not Arrive On Station:
+ISR
+• Time-on Station DTG: 080513:00ZAUG20
+• Time-off Station DTG: 082256:00ZAUG20
+• Aircraft Callsign: [
+1.4a
+• Msn Type: AREC
+• Primary Sensor: ANDAS4
+• Sensors Available: AH\GMESH
+(b)(6)
+USCENTCOM MDR 26-0038 to MDR 26-0046 Approved for Release to AARO
+03/27/26 000005

@@ -1,0 +1,52 @@
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 16 March 2026
+FOUO / Privacy Act applies
+• GUARDCALL DTG: 021122:00ZOCT20
+• Aircraft Callsign:
+-
+• Ground Station Callsign:
+1.4a, 1.4g
+• Aircraft Location: 40RCQ76(1)19(1)1.4a
+• Aircraft Heading: 264 M
+• Aircraft Altitude: FL160
+• Aircraft Airspeed: -
+• Number of Calls Noted from the Same Agency: 1
+• Guardcall Tone: Directive
+GENTEXT/GUARDCALL
+• Gentext:
+AT 1122Z 14a WAS HAILED ON GUARD
+(b)(1)1.4a, (b)(1)1.4g
+DEFENSE. ORDERS GIVEN: STANDARD CALL 14a RESPONDED WITH STANDARD
+RESPONSE 1. NO IMPACT TO THE MISSION
+GUARDCALL
+• GUARDCALL DTG: 021236:00ZOCT20
+• Aircraft Callsign:
+49.
+• Ground Station Callsign:
+1.4g, 1.4g
+• Aircraft Location: 40RCP/6k1118(1)14a
+• Aircraft Heading: 128 M
+• Aircraft Altitude: FL 160
+• Aircraft Airspeed: -
+• Number of Calls Noted From the Same Ageney: 1
+• Guardcall Tone: Professional
+GENTEXT/GUARDCALL
+• Gentext: (S/REL AT 1236Z, _1.4a WAS HAILED ON GUARDL
+(b)(1)1.4a, (b)(1)1.4g
+DEFENSE. ORDERS GIVEN: STANDARD CALL 1.4a RESPONDED WITH STANDARD
+RESPONSE 1. NO IMPACT TO THE MISSION
+GUARDCALL
+• GUARDCALL DTG: 021315:00ZOCT20
+• Aircraft Callsign:
+.48
+• Ground Station Callsign
+1.4a, 1.4g
+• Aircraft Location: 40RCP7(1108k1MAa
+• Aircraft Heading: 227 M
+• Aircraft Altitude: FL 160
+• Aireralt Airspeed: -
+3.5c. (b)(6)
+USCENTCOM MDR 26-0028
+Approved for Release to AARO- FOUO / PA applies
+03/16/26 000007

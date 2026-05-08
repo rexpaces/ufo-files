@@ -1,0 +1,41 @@
+F = 0.8, only the most recent 25 or so data points contribute to the final result, since all
+older data points are essentially weighted out of the solution.
+1.0
+0.9
+0.8
+0.7
+0.6
+0.5
+0.4
+0.3
+0.2
+0.1
+F=08
+0.0
+0
+F = 1 (equally weighted)
+F = 0.999
+F = 0.998
+F=0.995
+F ÷ 0.99
+F = 0.98
+F=0.S
+F ÷ 0.95
+50
+100
+150
+200
+250
+300
+Data Index (older ->)
+Figure 35. Exponential Weights for Fading-Memory Filters
+For the exponentially-weighted fading-memory filter, it can be shown that the
+recursive filter factor used in Eq. (12) is
+2, - LF
+(20)
+Since 0 ≤ F ≤ 1, a, in Eq. (20) does not approach zero as n approaches infinity (as the
+other two filters do), but instead approaches the value (1 - F). If F = 0, then a, = 1 for all
+mestrelent. in the limit as a all and eh one espite saule a eue a the t
+9/10/96
+93
+RTI

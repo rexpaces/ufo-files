@@ -1,0 +1,33 @@
+response 10.9* instead of 6.6 (0.033 ÷ 0.005 = 6.6) times as likely as a Mode-5 response,
+the differences in contours would be even less.
+15
+Atlas lIAS
+- -
+----
+105
+10€
+Mode 5P,
+10
+Crossrange Distance (nm)
+5
+•-_-
+0
+1- -
+-5
+-10
+B = 1,000
+A = 3.00
+-15
+-5
+0
+5
+10
+15
+20
+25
+Downrange Distance (nm)
+Figure 16. Atlas IIAS Mode-5 Ship-Hit Contours with A = 3.00
+* From Table 15, 86.2 + 7.9 = 10.9.
+9/10/96
+53
+RTI

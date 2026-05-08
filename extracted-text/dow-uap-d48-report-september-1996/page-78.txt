@@ -1,0 +1,32 @@
+6.5 Shaping Constants for LLV1
+Shaping constants for LLV1 were developed as described in Section 6.3 for Delta,
+except that a total of 290,000 simulations were made between the programming time of
+1 second and staging at 290 seconds. The percentages of vehicles that break up during
+simulated random-attitude turns are plotted in Figure 29. As expected, the results are
+similar to those shown previously for Atlas, Delta, and Titan although, due to its higher
+acceleration, the rapid drop-off from near 100% breakup occurs at an earlier time for
+the LLV1 than for the other vehicles.
+100
+90
+80
+70
+LLV1
+a-alpha in deg-lb/t?
+- q-alpha = 5,000
+- - q-alpha = 10,000
+•---- q-alpha = 20,000
+Breakup Percent (%)
+40
+30
+20
+10
+40
+80 120 160
+200
+Failure Time (sec)
+Figure 29. LLV1 Breakup Percentages
+240
+280
+9/10/96
+69
+RTI

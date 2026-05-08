@@ -1,0 +1,12 @@
+1.4(a)
+1.4(a)
+GENTEXT/UAP
+• VAP Description (e.g., size, shape, color, markings, recognizable features): (Series 70
+C) AT 1653Z, 1.4(a)
+OBS 2X ROUND WHITE HOT UAPS
+DYNAMIC SOUTH AT APPROX 240NM/HOUR IVO 35SQT3423692957.
+• Gentext (UAP Event Description): (SB€R
+) AT 1653Z,
+1.4(a)
+OBS 2X UAPS DYNAMIC SOUTH AT APPROX 240NM/HOUR IVO 35SQT3423692957.
+i.4(a)

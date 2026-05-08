@@ -1,0 +1,40 @@
+Report
+Number
+Date
+19
+22
+22
+24
+28
+29
+ONLOCOA
+**Hour
+1215
+1130
+2120
+1330
+2015
+1345
+1430
+1550
+2330
+1600
+1830
+Location
+Manitou Springs, Colorado
+Oklahoma City, Oklahoma
+Greenfield, Hassachusetts
+Mt. Hainier, washington
+Maxwell Field, Alabama
+Nera White Sands, liew lexico
+Bakersfield, California
+Ennett, Idaho
+Clay Center, Kansas
+Fairfield-Suisun, California
+Koshkonong, wisconsin
+East Troy, Wisconsin
+it. Baldy, California
+Grand Falls, New foundland
+harmon Field, Newfoundland
+Elmendor? Field, Alaska
+#Local standard Time

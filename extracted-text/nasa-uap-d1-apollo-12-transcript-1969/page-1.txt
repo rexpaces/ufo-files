@@ -1,0 +1,73 @@
+)
+)
+05 19 14 58
+05 19 16 31
+05 19 16 35
+05 19 16 37
+05 19 16 45
+05 19 20 05
+05 19 20 09
+05 19 20 14
+05 19 20 22
+05 19 20 27
+05 19 20 31
+05 19 20 36
+05 19 20 53
+05 19 20 59
+05 19 21 10
+05 19 21 20
+05 19 23 14
+05 19 23 20
+05 19 23 39
+05 19 23 52
+05 19 23 57
+05 19 24 05
+cC
+. CC
+CDR-IM
+CC
+CDR-IM
+CMP
+CC
+CMP
+CC
+CMP
+CMP
+cc
+CMP
+cc
+CMP
+CDR-IM
+cc
+CDR-LM
+CC
+Tape 90/3
+Page 742
+That's affirmative. We're ready for the E-MOD.
+Intrepid, Houston.
+Go.
+If you will give us POO and ACCEPT, we'll give
+you a CSM state vector and RLS update.
+You have POO and ACCEPT.
+Hello, Houston; Yankee Clipper.
+Yankee Clipper, Houston. Loud and clear.
+Well, hello there, stranger. How are you?
+Morning, Dick. We are fine. How are you?
+Well, pretty good. I hope you would like to have
+some
+company for a change.
+Roger. Got the house clean?
+Roger. You got a couple of coal miners coming
+up to see you.
+That's okay. I'll be glad to see them.
+Intrepid, Houston. The computer is yours.
+ACCEPT, Ye he Can up, LE you will go POO and
+All yours.
+Houston, you got the lift-off time for me?
+Stand by.
+Intrepid, Houston. Your lift-off time is
+142:03:47.
+I copy 142:03:47.00.
+Affirmative.
+Clipper, Houston. Computer's yours.
+:

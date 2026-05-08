@@ -1,0 +1,39 @@
+Хл = Хл-1 (1-an) + X, (a,)
+Xn = X-1+an(x,- Xr-1)
+For the equally-weighted case, the recursive filter factor a, = 1/n.
+Using the same example, with X. = 0,
+Xi = x,
+6
+x== X1+½(X-X1) = 6+½(5-6) =5.5
+X = X=+}(X-X2) =55+½(1-55) =6.0
+(12)
+(13)
+In general terms, this recursive formulation of the least squares solution is called an
+expanding-memory filter, as opposed to a sliding-window or fixed-length filter. In an
+expanding-memory filter, the solution is always based on the entire data set. In the
+equally-weighted case, all data points have an equal influence on the solution,
+regardless of their locations in the sequence.
+eacadat pen thin the sedience i berted a declege vegraces zero increased
+number of points being fit. If the data being fit should actually describe a constant, this
+is exactly what is desired. Normally, however, the function that the data should fit is
+unknown, and a constant function is used merely as an approximation to smooth or
+edit the data. What is desired is a recursive least squares fit that assigns a decreasing
+weight to data of increasing age, so the fit de-weights data points used in earlier
+recursions.
+In a fading-memory filter, the weighting factor decreases as time recedes into the past,
+so that the importance of any given datum will decrease as the age of the datum
+increases. An example of such a filter is one in which each datum is weighted by its
+count or index number in the sequence:
+¿ix,
+Xn = 11
+(14)
+Using the same numerical example as before, where x, = 6, x, = 5, and x, = 7,
+X = 1•6+2.5+3.7
+- =
+1+2+3
+37 = 6.17
+6
+(15)
+9/10/96
+91
+RTI

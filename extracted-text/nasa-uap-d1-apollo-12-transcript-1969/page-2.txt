@@ -1,0 +1,75 @@
+.
+(
+....... i
+-
+05 19 24 11
+05 19 24 23
+05 19 24 43
+05 19 24 52
+05 19 25 33
+05 19 25 40
+05 19 25 41
+05 19 25 48
+05 19 27 17
+05 19 27 20
+05 19 27 25
+05 19 27 56
+05 19 28 25
+05 19 28 42
+05 19 28 44
+05 19 29 10
+CMP
+CC
+cc
+CMP
+cc
+Tape 90/4
+Page 743
+Okay. And Jerry, will you find out what they
+want to do about this battery charge, because
+I'm using the bus ties during the rendezvous?
+Roger.
+Yankee Clipper, Houston. Why don't you figure
+on terminating the battery charge at LOS?
+perore to a net it ot might take Just
+all the way up.
+Clipper, Houston. We prefer that you terminate
+at LOS
+on this pass.
+CMP
+Roger.
+CC
+Roger. That would be one less thing for us to
+keep track of prior to lift-off.
+CMP
+Okay.
+CDR-IM Say, Houston; Intrepid.
+CC
+Intrepid, Houston. Go.
+IMP-LM
+Roger.
+When you look out the AOT in the dark
+quadrant? You can see these lights - particles
+of light, flashes of light just seem to come
+from - in this case, I'm looking in quadrant 1
+which is the left one.
+It's coming from behind
+me, the left, and they're just sailing off in
+space.
+I was thinking they're dropping from my
+water boiler, but it looks like some of those
+things are escaping the Moon.
+They really haul
+out of here and just press off at the stars.
+cC
+CC
+CMP
+CC
+Roger.
+Yankee Clipper, Houston with a P22 tracking PAD.
+Go ahead.
+Roger. Your target is IM; I, is 139:57:39;
+T2 is 140:02:38; south 05; Latitude is
+minus 3--
+CMP
+Roger. T 112 -

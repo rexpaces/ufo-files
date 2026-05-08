@@ -1,0 +1,37 @@
+The best-fit values of B and A shown in Figure 27 and Figure 28 are tabulated for
+convenient reference in Table 24. For breakup ga's of 10,000 and 5,000 deg-lb/ft, the
+currently-used value of B = 1,000 provided a better data fit than other values of B that
+were investigated.
+Table 24. Shaping Constants for Titan IV
+(sec)
+300
+Breakup qa
+(deg-lb/ft)
+none
+B
+1,000
+20,000
+10,000
+300
+5,000
+none
+20,000
+10,000
+5,000
+10,000
+2,000
+1,000
+1,000
+A
+2.00
+2.95
+3.25
+3.50
+2.70
+3.15
+3.25
+3.50
+Risk calculations in the launch area were not made for Titan IV.
+9/10/96
+68
+RTI

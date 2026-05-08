@@ -1,0 +1,43 @@
+For the recursive form of this filter, where each datum is weighted by its position in the
+chronological sequence, the recursive filter factor for the n" point is given by
+2 n
+2
+(16)
+n (n+1)
+n+1
+Using Eq. (12),
+n=1|a,=1|Xı=x,=6
+n=2-31 x=6+3(5-6)-533
+(17)
+3...
+n=3ja,=|X=5.33+](7-533)=6.17
+The "memory" (i.e., importance) of older data in this filter fades at a rate dictated by
+the filter. In this case, the 50" value is 50 times more important than the first, and the
+100" value is twice as important as the 50" and 100 times more important than the first.
+The exponentially-weighted filter provides the analyst with more flexibility. This filter
+uses F as a weighting factor, where the filter-control constant F is a value chosen
+between zero and one, and i is the "age-count" of the i" data point. For this filter, i = 0
+now designates the current or latest data point, i = 1 designates the immediately
+preceding or next-to-last data point, etc., so the data points are indexed in reverse
+chronological order starting with zero. The weighted least-squares solution is
+F'
+Xn-i
+Xr =
+j=0
+(18)
+i=0
+Using F = 0.9 and the same example as before,
+F°+ F'+ F2
+= (9)(1) + (9) 5) + (9) (6)
+(9)" + (9)" + (9)?
+(19)
+= 7+4.5 + 4.86
+16.36
+- =
+2.71
+2.71
+- = 6.04
+The weighting of each data point for sample sizes up to 300 is shown in Figure 35 for
+values of F from 0.8 to 1.0. For F = 1, all points in the sample are weighted equally. For
+9/10/96
+RTI

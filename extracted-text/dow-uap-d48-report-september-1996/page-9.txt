@@ -1,0 +1,58 @@
+Table 19. Sample Impact Distribution for Atlas IIAS with No Breakup
+Table 20. Shaping Constants for Atlas IIAS
+Table 21. Shaping Constants and Related Risks for Atlas IIAS.
+Table 22. Best-Fit Conditions for Atlas IIAS
+Table 23. Shaping Constants and Related Risks for Delta-GEM.
+Table 24. Shaping Constants for Titan IV
+Table 25. Shaping Constants for LLV1...
+Table 26. Summary of A Values for B = 1,000.
+Table 27. Failure Probabilities for Atlas, Delta, and Titan....
+Table 28. Recommended Response-Mode Percentages for Flight Phases 0-2
+Table 29. Recommended Response-Mode Percentages for Flight Phases 0 - 1...
+Table 30. Absolute Failure Probabilities for Response Modes 1 - 5
+Table 31. Summary of A Values for B = 1,000..
+Table 32. Summary of Optimum Mode-5 Shaping Constants..
+Table 33. Effect on f-Ratio of Varying Mode-5 Constant A (B = 1000) - Part 1
+Table 34. Effect on f-Ratio of Varying Mode-5 Constant A (B = 1000) - Part 2
+Table 35. Effect on f-Ratio of Varying Mode-5 Constant B (A = 3) - Part 1.
+Table 36. Effect on f-Ratio of Varying Mode-5 Constant B (A = 3) - Part 2...
+Table 37. Filter Application for Failure Probability.
+Table 38. Flight-Phase Definitions...
+Table 39. Flight Phases by Launch Vehicle
+Table 40. Summary of Atlas Vehicle Configurations
+Table 41. Atlas Launch History..
+Table 42. Summary of Delta Vehicle Configurations
+Table 43. Delta Launch History.
+Table 44. Summary of Titan Vehicle Configurations
+Table 45. Titan Launch History
+Table 46. Thor Launch History.
+9/10/96
+vi
+41
+• 48
+..50
+..52
+.. 64
+.. 68
+..72
+...72
+..75
+...75-
+..75
+..76
+77
+..77
+..82
+..83
+..84
+.. 85
+.95
+..99
+.99
+.. 101
+103
+133
+136
+147
+.149
+165

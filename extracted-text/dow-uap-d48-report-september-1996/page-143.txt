@@ -1,0 +1,32 @@
+Configuration
+1910, 1913,
+1914
+2310, 2313,
+2314
+2910, 2913,
+2914
+3910, 3913,
+3914
+3920, 3924
+4920
+5920
+6925
+7925
+Description
+Stg. O: Nine Castor Ils employed
+Stg. 3: Varied: none (1910), TE-364-3 (1913), TE-364-4 (1914)
+PLF: 96-inch diameter replaced 65-inch
+Stg. O: Three Castor Ils employed
+Stg. 1: RS-27 replaced MB-3
+Stg. 2: TR-201 engine replaced AJ10-118F
+Stg. 3: Varied: none (2310), TE-364-3 (2313), TE-364-4 (2314)
+Stg. O: Nine Castor lIs employed
+Stg. 3: Varied: none (2910), TE-364-3 (2913), TE-364-4 (2914)
+Stg. O: Nine Castor IVs replaced Castor IIs
+Stg. 3: Varied:none or PAM (3910), TE-364-3 (3913),TE-364-4 (3914)
+Stg. 3: Varied: none or PAM (3920), TE-364-4 (3924)
+Stg. 0: GEM replaced Castor IVA
+Stg. 1: RS-27A replaced RS-2"
+9/10/96
+134
+RII

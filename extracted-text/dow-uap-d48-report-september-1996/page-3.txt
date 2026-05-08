@@ -1,0 +1,80 @@
+REPORT DOCUMENTATION PAGE
+Form Approved
+OMB No. 0704-0188
+gathering and maintaining the data needed, and completing and reviewing the collection of information.
+1. AGENCY USE ONLY (Leave blank)
+2. REPORT DATE
+September 10, 1996
+4. TITLE AND SUBTITLE
+Modeling Unlikely Space-Booster Failures in Risk Calculations
+3. REPORT TYPE AND DATES COVERED
+Final
+5. FUNDING NUMBERS
+C: FO4703-91-C-0112
+TA: 10/95-77
+6. AUTHORIS
+James A. Ward, Ji
+Robert M. Montgomery
+7. PERFORMING ORGANIZATION NAME(S) AND ADDRESS(ES)
+Research Triangle Institute *
+ACTA, Inc. **
+13000 N. Atlantic Avenue
+Skypark 3
+¡Cocoa Beach, FL 32931
+23430 Hawthorne Blvd., Suite 300
+Torrance, CA 90505
+9. SPONSORING / MONITORING AGENCY NAME(S) AND ADDRESSES)
+Department of the Air Force (ASPC)
+Department of the Air Force (AFSPC)
+30th Space Wing
+45th Space Wing
+Vandenberg AFB, CA 93437
+Patrick AFB, FL 32925
+Mr. Martin Kinna (30 SW/SEY)
+Louis J. Ullian, Jr. (45 SW/SED)
+11. SUPPLEMENTARY NOTES
+* Subcontractor
+** Prime Contractor
+12a. DISTRIBUTION / AVAILABILITY STATEMENT
+Distribution authorized to US Govemment agencies and their contractors to protect
+administrative/operational use data, 10 September 96. Other requests for this document shall
+be referred to the 30th Space Wing (AFSPC) Safety Office (30 SW/SE), Vandenberg AFB, CA
+93437, or 45th Space Wing (AFSPC) Safety Office (45 SW/SE), Patrick AFB, FL 32925.
+8. PERFORMING ORGANIZATION
+REPORT NUMBER
+RTI/5180/77-43F
+10. SPONSORING/ MONITORING
+AGENCY REPORT NUMBER
+130510-12-96-12
+12b. DISTRIBUTION CODE
+13. ABSTRACT (Maximum 200 words)
+Missile and space-vehicle performance histories contain many examples of failures that cause, or have the
+¿potential to cause, significant vehicle deviations from the intended flight line. In RT's risk-analysis program,
+DAMP, such failures are referred to as Mode-5 failure responses. Although Mode-5 failure responses are much
+less likely to occur than those that result in impacts near the flight line, risk-analysis studies are incomplete without
+them. This report shows how impacts from Mode-5 failures are modeled in program DAMP. The impact density
+¡function used for this purpose contains two shaping constants that control the rate at which the density function
+drops in value as the angular deviation from the flight line and the impact range increase. Certain Mode-5
+malfunctions are simulated, and the two shaping constants then chosen by trial and error so that impacts from the
+simulated malfunctions and the theoretical density function are in close agreement. An appendix to the report
+contains a listing and brief narrative failure history of the Atlas, Delta, and Titan missile and space-vehicle launches
+from the Eastern and Western Ranges from the beginning of each program through August 1996. Each entry
+gives the vehicle configuration, whether the flight was a success, the flight phase in which any anomalous behavior
+occurred, and a classification of vehicle behavior in accordance with defined failure-response modes.
+14. SUBJECT TERMS
+launch risk, unlikely failure modeling, booster failure probabilities
+NUMBER OF PAGES
+16. PRICE CODE
+17. SECURITY CLASSIFICATION
+OF REPORT
+Unclassified
+NSN 7540-01-280-5500
+SECURITY CLASSIFICATION
+OF THIS PAGE
+Unclassified
+19. SECURITY CLASSIFICATION
+OF ABSTRACT
+Unclassified
+20. LIMITATION OF ABSTRACT
+SAR
+298-102

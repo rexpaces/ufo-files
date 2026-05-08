@@ -1,0 +1,38 @@
+There are other ways to show how the value chosen for A affects the Mode-5 impact
+density function. For five values of A, the plots in Figure 33 show the percentages* of
+Atlas IIAS impacts that lie between the flight line and any radial line through the launch
+point that makes an angle 0 with respect to the flight line. If A = 3.0, it can be seen that
+approximately 46% of all Mode-5 impacts lie between 0° and 20°. If A is 4.0, the percentage
+of impacts between 0° and 20° increases to about 64%.
+100
+ooooooo
+-----
+90
+80
+70
+60
+50
+40
+Data for Atlas lIAS
+B = 1000
+30
+20
+10
+- A = 1.0
+-- A = 2.0
+•--- A = 3.0
+- A = 4.0
+• A = 5.0
+0
+0
+20
+40
+60 80 100 120 140 160 180
+Theta (deg)
+Figure 33. Percentage of Impacts Between Flight Line and Any Radial
+* The Mode-5 impact density function must be integrated numerically to arrive at the values plotted in
+igure 33. Since the quantity R that appears in the density function is trajectory dependen
+omewhat different curves would be obtained for other trajectories and vehicles
+9/10/96
+87
+RTI

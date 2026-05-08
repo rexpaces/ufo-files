@@ -1,0 +1,28 @@
+for example, the risks are over 20 times as great if the vehicle's breakup qa is 20,000
+rather than 5,000 deg-lb/ft.
+6.4 Shaping Constants for Titan IV
+Mode-5 shaping constants for Titan IV were developed as described in Section 6.3 for
+Delta, except that a total of 290,000 simulations were run between the programming
+ime of 18 seconds and staging at 300 seconds. The percentage of vehicles that break up
+during simulated random-attitude turns are plotted against failure time in Figure 26.
+The same qa's used with Atlas and Delta were used here, and similar breakup results
+were obtained.
+Titan IV
+d-alpha in deg-b/t?
+- q-alpha = 5,000
+- - - q-alpha = 10,000
+- q-alpha = 20,000
+Breakup Percent (%)
+FEEI
+10
+0
+40
+80
+120 160
+200
+Failure Time (sec)
+Figure 26. Titan IV Breakup Percentages
+240 280
+9/10/96
+65
+RTI

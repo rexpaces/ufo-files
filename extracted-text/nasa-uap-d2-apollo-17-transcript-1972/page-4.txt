@@ -1,0 +1,67 @@
+Tape 5/5
+00 03 40 01
+CMP
+00 03 40 13
+LMP
+CC
+CDR
+CMP
+00 03 40 38
+00 03 41 00
+CMP
+00 03 41 19 CMP
+00 03 41 42
+CMP
+LMP
+00 03 41 55
+CMP
+00 03 41 59
+CDR
+CMP
+00 03 42 12
+CMP
+00 03 42 19
+00 03 42 29
+LMP
+CMP
+CMP
+CDR
+CMP
+LMP
+CMP
+Okay.
+SECS LOGIC is CLOSED; SECS ARM are CLOSED;
+LOGIC POWER is ON.
+Okay.
+17, Houston. You have a GO for I&D.
+Okay.
+A GO for T&D.
+Okay. We'll ARM the PYROs. And we'll hit the GDC
+ALIGN.
+And maneuver's complete. And 0180 and 0? On the
+GDC? No. It's just ... It's kind of diddling.
+Okay. DELTA-V in NORMAL.
+S-IVB, okay. Okay, switches are all set.
+Okay; 59:30.
+Okay. Let's start the DET.
+Tickity-tick-tickity, Houston. We're running
+at 59:30.
+Roger.
+Okay.
+Okay.
+Okay.
+That's LAUNCH VEHICLE SEP, push button.
+MC in AUTO.
+Next?
+SEPARATION, Houston.
+Okay, check the
+covers.
+Okay.
+And check the
+other ones off.
+They're all
+Okay, I'm going to start the - My gosh, look at
+the junk!
+Okay; there's 15 seconds.
+Pitch her
+up. Okay, we'll PROCEED on the - -

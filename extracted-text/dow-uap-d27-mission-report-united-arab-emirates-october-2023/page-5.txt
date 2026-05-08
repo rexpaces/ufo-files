@@ -1,0 +1,40 @@
+Declassified by MG Richard A. Harrison.
+USCENTCOM Chief of Staffi
+Declassified on: 24 October 2025
+• JTAC Callsign: ITC
+• Gentext/Additional Details: (-
+AT 1822Z, (0X0)14 WAS 7-LINED. DID NOT ARRIVE ON-STATION DUE TO WX RTB AT 0405Z.
+• Did not Arrive On Station: On
+Off Station
+• Time Off Station DTG:
+• Total Time On Station:
+• Gentext/Additional Details:
+NIB
+• Earliest Time Intelligence of Value: 062256:00ZJUN24
+• Latest Time Intelligence of Value: 062330:00ZJUN24
+• NIB ID: -
+• ISR Support or Effect: FMV
+• Target Name: |
+(b)(1) 1.4a
+• Location of Interest (LOI): -
+• Location (MGRS): 40RGM86)(1)1.4d)(1)1.4a
+• Requested Classification of Reports: CBCRERINER X6-03A, FBI
+• Dissemination POCs or Common File: -
+• EEIs: N
+A. BEGIN SCANS AT 75NM WEST, NORTH, AND EAST OF SP FOR DHOWS TRANSITING IN
+THE DIRECTION OF SP
+B. PROVIDE SITREP WITH FLAG STATUS, FLAG, OR NO FLAG VISIBLE AND COUNTRY OF
+FLAG (IF POSSIBLE), COORDINATES AND OBSERVED ACTIVITY.
+C. CALL OUT ANY IDENTIFIABLE EQUIPMENT, COMMS EQUIPMENT, PERSONS WEAPONS,
+CARGO ON BOARD TO INCLUDE CANCAS COVERED ITEMS
+GENTEXT/NIB
+• Gentext: (SECRETIRE X€ 034, FYB1)
+UPON ARRIVAL TO SP AT 2256Z, (oxl)14a OBSERVED NO PERSONNEL OR VEHICLE ACTIVITY.
+BETWEEN 2257Z-2330Z, (b)(1)1.4a CONDUCTED SCANS IVO THE SP AND PROVIDED CALLS ON
+ANY DHOW ACTIVITY. ITC INTENT MET.
+UAP
+• Initial Contact DTG: 070457:00ZJUN24
+3.5c, FOIA Exemption (b)(6)
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S
+Approved for Release to AARO
+10/28/25 005

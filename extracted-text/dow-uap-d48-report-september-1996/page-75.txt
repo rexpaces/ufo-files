@@ -1,0 +1,39 @@
+Figure 27 shows the percentages of malfunction-turn impacts in 5º sectors for no
+breakup and for breakup ga's of 20,000, 10,000, and 5,000 deg-Ib/ft. For B = 1,000,
+theoretical Mode-5 impact distributions are also plotted in the figure using best-fit
+values of A. This value of B was chosen since it is currently used by RTI in making
+launch-area risk studies for 45 SW/SE. Within the sectors from 60° to ‡180°, where
+most population centers are located, data fits are reasonably good. As seen in the next
+figure, the divergence for the no-breakup case can be greatly reduced by selecting other
+values for B and A.
+100
+Percent in 5-deg sector (%)
+10
+Titan IV Random-Attitude: Failures through 300 sec
+Breakup q-alpha in deg-1b/1?
+• no breakup
+20,000
+10,000
+5,000
+B = 1,000
+A = 2.00
+Aim 2:95
+= A = 3:25
+-A= 3:50
+0.1
+..000
+0
+20
+40
+60
+80
+100
+120
+140
+Angle From Flight Path (deg)
+Figure 27. Titan Simulation Results with B = 1,000
+160
+180
+9/10/96
+66
+RTI

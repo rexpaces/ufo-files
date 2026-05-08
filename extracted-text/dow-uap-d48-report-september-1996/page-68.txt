@@ -1,0 +1,37 @@
+100
+Percent Impacts in 10-nm Interval
+10
+Atlas HAS
+Theoretical.
+- Breakup g-alpha = 20000 dege/
+.-*•- No Breakup
+1
+o.i
+0
+50
+100
+150
+200
+250
+300
+350
+Impact Range (nm)
+Figure 22. Impact-Range Distributions
+Theoretical impact percentages for the same 10-mile range intervals were obtained by
+integrating the Mode-5 impact-density function [Eg. (3)] between the angle limits of
+zero and T, and between the range limits of R, and R,, and doubling the results. The
+percentages are plotted in Figure 22. As pointed out in more detail at the end of
+Appendix B, the percentage of impacts in any range interval is independent of the
+values of A and B.
+Figure 22 shows that the range impact distributions for theoretical Mode-5 impacts and
+random-attitude failures for breakup qa's between 5,000 and 20,000 deg-Ib/ft are in
+excellent agreement out to 50 miles. Theoretical percentages and random-attitude
+percentages for qa = 5,000 deg-lb/ft (considered to be the most realistic value) are in
+good agreement out to 190 miles. Beyond that the differences appear fairly large,
+magnified as they are by the logarithmic scale, although the maximum absolute
+difference is only 0.4%. The steep rise in all curves at 350 miles is artificially created by
+lumping all impacts beyond 350 miles into one range interval instead of 10-mile
+intervals.
+9/10/96
+59
+RTI

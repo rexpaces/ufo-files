@@ -1,0 +1,114 @@
+F = 0.98. The conditional probability of a Mode-5 response was assumed to be 0.08
+(from the last line of Table 15), so the absolute probability was 0.031 × 0.08 = 0.0025.
+For the remaining cases in Table 21, the same assumptions were made for the total
+failure probability and for the probability of a Mode-5 response.
+Table 21. Shaping Constants and Related Risks for Atlas IIAS
+Breakup qa
+Mode-5 Ec
+Ps
+0.005
+0.0025
+0.0025
+(sec)
+118
+280
+280
+(deg-Ib/ft)
+14,000*
+(baseline)
+14,000 *
+(new p, & T,)
+none
+1,000
+1,000
+1,000
+20,000
+10,000
+5,000
+0.0025
+280
+none
+50,000
+20,000
+10,000
+0.0025
+5,000
+280
+none
+100,000
+20,000
+10,000
+5,000
+0.0025
+280
+none
+500,000
+20,000
+10,000
+5,000
+0.0025
+280
+none
+5,000,000
+20,000
+10,000
+5,000
+A
+3.00
+3.00
+1.90
+2.75
+3.20
+3.45
+3.15
+4.10
+4.50
+4.75
+3.40
+4.30
+4.75
+5.00
+4.00
+4.85
+5.30
+5.55
+4.75
+5.65
+6.10
+6.30
+(× 10°)
+227
+49.1
+139.8
+73.7
+33.4
+19.8
+144.9
+75.6
+37.1
+21.8
+144.8
+79.8
+36.1
+21.1
+143.6
+79.9
+35.9
+20.8
+144.8
+77.7
+34.2
+22.0
+* Interpolated from Figure 14
+As seen from Table 21, the Mode-5 risks are highly dependent on A and insensitive to
+the value chosen for B provided a proper choice is made for A. Even for values of B as
+different as 1,000 and 5,000,000, the Mode-5 risks (qa = 5,000) differ by only 12%. This
+difference drops for all other values of B. In fact, the differences probably have more to
+do with the choice of A than to any inherent difference in results due to the choice of B.
+For Atlas IIAS, 24% of the total Mode-5 E, in the launch area is due to one population
+center, and 51% of the total E, to only five population centers (see page 49 of Ref [3I). If
+values of A had been chosen so that theoretical distributions and random-attitude-turn
+distributions more nearly matched for the radial directions to these population centers,
+9/10/96
+50
+RTI

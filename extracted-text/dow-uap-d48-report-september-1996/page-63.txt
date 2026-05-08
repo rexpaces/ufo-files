@@ -1,0 +1,28 @@
+15
+Atlas IIAS
+10
+4
+10
+-5
+10
+10
+All Mode P,
+Crossrange Distance (nm)
+5
+--1
+-5
+-10
+B = 1,000
+A = 3.00
+-155
+0
+5
+10
+15
+20
+Downrange Distance (nm)
+25
+Figure 17. Atlas IIAS All-Mode Ship-Hit Contours with A = 3.00
+9/10/96
+54
+RTI

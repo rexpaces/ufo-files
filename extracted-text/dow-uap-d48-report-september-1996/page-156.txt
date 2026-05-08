@@ -1,0 +1,41 @@
+Shortly after the Challenger accident in 1986, when the US government decided to
+offload commercial payloads from the Space Shuttle, Martin Marietta announced plans
+to develop a Titan III commercial launch vehicle with its own funds. The commercial
+Titan Ill is derived from the Titan 34D with a stretched second stage and a bulbous
+shroud for dual or dedicated payloads. The first commercial Titan III was launched
+with two communications satellites in December 1989. Table 44 shows a summary of
+Titan space-vehicle configurations since Gemini."
+Table 44. Summary of Titan Vehicle Configurations
+Configuration
+II Gemini
+IIIA
+Description
+Titan II ICBM converted to a man-rated vehicle
+Same as Titan II Gemini except stretched stages 1 and 2, and an
+integral Transtage upper stage
+IIIB
+34B
+IlIC
+IIID
+IIIE
+34D
+II SLV
+III Commercial
+Same as IIIA except Agena upper stage instead of Transtage
+Same as IIIA except stretched stage 1
+Same as IIIA with added 5-segment SRMs
+Same as IIIC except no upper stage
+Same as IIID except Centaur upper stage and 14-foot diameter PLF
+Same as 34B with added 5½-segment SRMs. Uses either Transtage
+or IUS upper stage
+Refurbished II ICBM with 10-foot diameter PLF
+Same as 34D except stretched stage 2, single or dual carrier,
+enhanced liquid-rocket engines, and 13.1-foot diameter PLF. Can
+use PAM-D2, Transtage, or TOS upper stage
+IV
+Same as 34D except stretched stages 1 and 2, 7-segment SRM or 3-
+segment SRMU, and 16.7-foot diameter PLE. Can use IUS or
+Centaur upper stage
+9/10/96
+147
+RTI

@@ -1,0 +1,41 @@
+10014
+• Killbox (Location):
+• Mission Type: (b) (1)1.4a
+• JTAC Callsign:
+• Gentext/Additional Details:
+• Did not Arrive On Station:
+Off Station
+• Time Off Station DTG: (b)(1)1.4a
+• Total Time On Station: (b)(1)1.4a
+• Gentext/Additional Details:
+UAP
+• Initial Contact DTG
+• UAP Event Type: (b)(1)1.4a
+• UAP Maneuverability Observations:
+• UAP Response to Observer Actions:
+• MDS Type / Asset Type
+• Tail Number: (b)(1)1.4a
+• Friendly Aircraft Location j
+• Friendly Aircraft Altitude/Depth: (b)(1)1.4a
+• Friendly Aircraft Trajectory:
+• Observer Assessment of UAP:
+• Friendly Aircraft Speed: (b)(1)1.4a
+• Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns)::
+• Third-party Observers and/or Reporters:
+• Friendly Aircraft State:
+• Training Range (If applicable):
+• Operational Range:
+• UAP First Seen Location: (b)(1) 1.4a
+• UAP Last Seen Location #NE
+• UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured):
+• UAP Physical State: (o*()1.4a
+• Number of UAP Sighted: ®
+• UAP Propulsion Means:
+• UAP Payload:
+• UAP Under Intelligent Control (yes/no; if yes, describe):
+• UAP Signatures:
+• UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): NO
+• UAP RF Frequency:
+• UAP RF Duration:
+• UAP Event Serial Number: -
+(b 1)1.4a

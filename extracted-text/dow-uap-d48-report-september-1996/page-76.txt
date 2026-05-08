@@ -1,0 +1,39 @@
+The simulated impact distributions plotted in Figure 28 are identical to those shown in
+Figure 27. The theoretical Mode-5 percentages were obtained by testing various
+combinations of B and A until a good fit between the simulated malfunction-turn
+results and theoretical impact-distribution data was obtained in the sectors from 160° to
+‡180°. Although somewhat better fits may be possible for the lower breakup ga's, the
+effort to find them did not seem worthwhile, since the A's and B's shown in the figure
+produced fits that were more than adequate in the sectors where the population centers
+are located.
+100
+Percent in 5-deg sector (%)
+10
+Titan IN Random-Attitude Faitures through 300 sec
+Breakup q-alpha in deg-b/t?
+no breakup
+•
+20,000
+10,000
+5,000
+A = 2.70, B = 10,000
+A = 3.15, B= 2,000
+A = 3.25, B = 1
+,000
+A = 3.50, B = 1,000
+0.1
+0
+20
+40
+60
+80
+100
+120
+140
+160
+Angle From Flight Path (deg)
+Figure 28. Titan Simulation Results with Best-Fit Shaping Constants
+180
+9/10/96
+67
+RTI

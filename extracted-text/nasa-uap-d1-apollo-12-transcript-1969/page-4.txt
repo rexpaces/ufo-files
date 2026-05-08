@@ -1,0 +1,71 @@
+)
+:
+)
+06 00 21 42
+06 CO 21 51
+06 00 22 11
+06 00 22 22
+06 00 22 26
+06 00 22 27
+06 00 22 28
+06 00 22 33
+-06 00 22 47
+06 00 22 53
+06 00 22 59
+06 00 23 11
+06 00 23 19
+06 00 23 26
+06 00 23 33
+CMP
+Tape 93/8
+Page 778
+But I don't have you in the sextant. That's
+okay. Your blinking light's Just not blinking,
+that's all.
+CDR-IM
+Hey, Houston.
+It looks like our tracking
+light's burned out. Dick hasn't been able to
+find us in this sextant.
+And on the first
+nightside pass we had little bits and pieces
+floating along with us and we could tell that
+the tracking light was flashing on them. And
+we still have, I've presumed to think, bits
+and pieces floating along and nothing's flashing
+on them, so I'm pretty sure it burned out.
+cC
+LMP-LM
+Roger, Pete.
+Yes, sir. Okay.
+CC
+Hi, Intrepia.
+IMP-LM Okay.
+CC
+This is Houston. How'd your sweepdown fore
+and aft go?
+CDR-LM
+It's getting much cleaner in here running this
+way; and,
+also, Yankee Clipper informs me he
+has the television all set up. When we come
+around the hora, we'll come around with the
+cC
+CDR-IM
+Roger.
+Who knows, you may get to see the first
+whifferdill.
+CC
+CDR-IM
+CC
+CMP
+Roger, Pete. Our electrical watchers say that
+the current indicates that your tracking light
+is on.
+Okay. Now we just turned it off. Now does the
+current show that?
+It - It sure does, Pete.
+You're - they're - You're flying through the
+air backwards, then, Pete, because I don't see
+CDR-LM Well, my ball tells me I'm pointed at you, Dick,
+• and so does my radar.

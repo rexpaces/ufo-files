@@ -1,0 +1,43 @@
+Declassified by MG Richard
+USCENTCOM Chief of Staff
+Declassified on: 20 March 2026
+Harrison
+• Gentext: -
+Timeline
+Landing
+• Last Land Location (ICAO Code): OKAS
+• Last Land Time: 090045:00ZAUG20
+• Last Engine Shutdown Time: 090055:00ZAUG20
+• Total Mission Time: 21 hours 8 minutes
+• Gentext/Additional Details: -
+GUARDCALL
+• GUARDCALL DTG: 081250:00ZAUG20
+• Aircralt Callsign:
+• Ground Station Callsign: IRANIAN AIR DEFENSE GUARD
+• Aircraft Location: 40RCP981.4aP 71.4a
+• Aircraft Heading: HDG 200
+• Aircraft Altitude: FL 170
+• Aircraft Airspeed: 110 KIAS
+• Number of Calls Noted from the Same Agency: 1
+• Guardcall Tone: PROFESSIONAL
+GENTEXT/GUARDCALL
+• Gentext: (CARE
+AT 1250Z, 1.4a WAS HAILED ON GUARD 14a
+BY IRANIAN AIR
+DEFENSE. ORDERS GIVEN: STANDARD CALL. 1.4a RESPONDED STANDARD RESPONSE.
+NO IMPACT TO THE MISSION
+OBSERVATION
+• Observation DTG: 080726:00ZAUG20
+• Aircraft Callsign: 1.4a
+• Aircraft Location: 39RWK951.4a531.4a
+• Aircraft Heading: -
+• Aircraft Altitude: -
+• Aircraft Airspeed: -
+• Relative Bearing or Clock Position: -
+• Range: -
+• Killbox & Keypad: -
+• Observed Activity Location: 39RVL901.4a5 31.4al
+USCENTCOM MDR 26-0038 to MDR 26-0046
+(b)(G)
+Approved for Release to AARO
+03/27/26 000004

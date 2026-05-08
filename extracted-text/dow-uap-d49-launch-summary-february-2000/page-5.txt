@@ -1,0 +1,63 @@
+DT&E
+DT&E PHASE I
+DT&E PHASE II
+DUAL LAUNCH
+EOS
+ERCS
+EXOSAT
+FAST
+FDE
+FOT
+FTM
+GBI
+GEOS
+GEOSAT
+GFO
+GLCM
+GRP
+HCMM
+HP
+ICBM
+IDF
+IFT
+IPA
+IPMS
+IRAS
+IRBM
+IRR
+IRS
+ITOS
+IWST
+JAWSAT
+Development Test & Evaluation
+Development Test & Evaluation (Missile Functional Performance [Peacekeeper])
+Development Test & Evaluation (Missile Reentry Vehicle Capabilities and Silo Intergradation [Peacekeeper])
+The launch of two missiles one after another
+Earth Observation System
+Emergency Rocket Communications System (494L)
+X-Ray Observatory Satellite
+Fast Auroral Snapshot Explorer
+Force Development Evaluation (Replace the term OT PHASE II testing)
+Follow-on Operational Test (Replaced by OT PHASE |I) (Category IV before 1 July 1963)
+Flight Test Missile
+Ground Based Interceptor
+Geodetic Earth Orbiting Satellite
+Geodetic Satellite (Navy)
+Geosat Follow-on
+Ground Launch Cruise Missile
+Guidance Replacement Program
+Heat Capacity Mapping Mission
+Helicopter Pad
+Intercontinental Ballistic Missile
+Integrated Demonstration Flight
+Integrated Flight Test
+ICBM Penetration Aids
+Inertial navigation system Performance Measurement System
+Infrared Astronomical Satellite
+Intermediate Range Ballistic Missile
+Industrial Research Rocket
+Interim Recovery System
+Improved Tiros Operational Satellite
+Integrated Weapons System Training (RAF/SAC)
+Joint Air Force Academy Weber State
+iv

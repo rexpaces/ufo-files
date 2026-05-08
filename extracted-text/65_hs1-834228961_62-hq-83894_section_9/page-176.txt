@@ -1,0 +1,10 @@
+found Class +
+dl D0
+10-24
+lam
+Ост 17
+4 38 РМ *СП
+RECEIVED - TOLSON
+5293
+Der 17 6 12PH*80
+EG-DIRECTOR

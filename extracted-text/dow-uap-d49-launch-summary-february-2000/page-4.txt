@@ -1,0 +1,62 @@
+ABRES
+ABRV
+ACC
+ACE
+ADC
+AE
+AEC
+AFMC
+AFSC
+AFSPC
+AMARV
+AMROC
+ANT
+AST
+ASTP
+ASTRID
+BALLISTIC
+BATSAT
+BOMARC
+BMRS
+COBE
+COs
+CRL
+CTL
+DAD
+DASO
+DG
+DMSP
+DMSS
+DT
+GLOSSARY
+Advanced Ballistic Reentry System
+Advanced Ballistic Reentry Vehicle (Formerly LBRV)
+Air Combat Command (Strategic Air Command [SAC] prior to 1 June 1992.)
+Advanced Control Experiment
+Aerospace Defense Command
+Atmosphere Explorer
+Atomic Energy Commission
+Air Force Materiel Command (Air Force Systems Command [AFS] prior to 1 July 1992.)
+Air Force Systems Command (Air Research & Development Command [ARDC] prior to 1 Apr 1961.)
+Air Force Space Command
+Advanced Maneuverable Reentry Vehicle
+American Rocket Company
+Advanced Nose Tip
+Airborne Surveillance Testbed
+Army Special Test Program
+Advanced Single Stage Rapid Insertion
+Flight exercise involving ballistic reentry
+Basic Advanced Technology Satellite
+Boeing and Michigan Aeronautical Research Center
+Ballistic Missile Reentry System
+Cosmic Background Explorer
+Cosmic Ray Observation Satellite
+USAF Cambridge Research Laboratories (Merged into AFSC on 1 April 1971)
+Combat Training Launch
+Dual Air Density
+Demonstration and Shakedown Operation (Category III before 1 July 1963)
+Data Gathering
+Defense Meteorological Satellite Program
+Defense Meteorological Satellite System
+Dedicated Target
+ili

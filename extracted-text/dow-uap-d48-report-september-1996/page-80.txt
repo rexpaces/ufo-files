@@ -1,0 +1,36 @@
+Figure 31 shows that a good fit for the no-breakup case is possible if higher values of B
+and A are used. The simulated malfunction-turn impact distributions for the breakup
+cases plotted in this figure are identical with those in Figure 30. Since the theoretical
+percentages for B = 1,000 produced excellent fits, these values were simply replotted in
+rigure 31. For the no-breakup case, various combinations of B and A were tried before
+arriving at the plot shown in the figure.
+100
+10
+LLV1 Random-Attitude Failures through 290 sec
+Breakup q-alpha in deg-1b/t?
+no breakup
+20,000
+10,000
+5,000
+Percent in 5-deg sector (%)
+....
+A = 2.45, B = 10,000
+A = 2:60, B = 1,000
+- A = 2.70, B- 1,000
+A = 2.75, B = 1,000
+0.1
+0.01
+20
+40
+60
+80
+100
+120
+140
+160
+Angle From Flight Path (deg)
+Figure 31. LLV1 Simulation Results with Best-Fit Shaping Constants
+180
+9/10/96
+71
+RTI

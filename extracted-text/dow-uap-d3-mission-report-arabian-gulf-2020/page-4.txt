@@ -1,0 +1,37 @@
+D014a
+• Data Link:
+• Gentext:
+Timeline
+Takeoff
+• Callsign: (b)(1)1.4a
+• Number of Aircraft: ®
+• Asset Type (Aircraft)*/*
+• Aircraft Tail Number(s): (b)(1)1.4a
+• Takeoff Location (ICAO Code)
+• Takeoff Time DTG: (bX(1)1.4a
+• Mode 3 (IFF Codes):
+• Gentext/Additional Details: (SECRET/REL TO-USA, FVEY) WEATHER WAS (NOT) A FACTOR
+(EXPLAIN WHY IF IT WAS)
+• Mission Canceled:
+Landing
+• Last Land Location (ICAO Code): (6)(1)1.4a
+• Last Land Time: (b)(1)1.4a
+• Last Engine Shutdown Time: (b (1)1.4a
+• Total Mission Time: (b)(1)1.4a
+• Gentext/Additional Details:
+ISR
+• Time-on Station DTG: (b)(1)1.4a
+• Time-off Station DTG: (b)(1)1.4a
+• Aircraft Callsign: (b)(1)1.4a
+• Msn Type: (b)(1)1.4a
+• Primary Sensor: (b)(1)1.4a
+• Sensors Available: (b)(1)1.4a
+• Tasking Type: (b)(1)1.4a
+• Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): -
+• BE Number (if NTISR): -
+• Tasked Start Point: (b)(1)1.4a
+• Activity Description: ISR
+• FMV or Image File Name (if NTISR): -
+• EEIs Observed:
+• Number of EEIs:
+(b (1)1.4a

@@ -1,0 +1,22 @@
+(b()1.4a
+Misrep 8799515
+Narrative
+(b 1)1.4a
+(b)(1)1.4a, (b)(1)1.4c
+Admin
+CLASSIFICATION
+• Classification: SECRET
+• Associated Caveats: (b) (1)1.4a
+• Classification Source (MS or Classification Guide ID): (b)(1)1.4a
+• Declassification Date (YYYYMMDD): 20480603
+OPERATION
+• Operation: (b)(1)1.4a
+• Domain: (77
+• Operations Center: (0x(1)1.4a
+• Major Command (MAJCOM): AFCENT
+• Combatant Command (COCOM): (b)(1)1.4a
+MSGID
+• Report Type: MISREP
+• Originator (Unit or Squadron): (b)(1)1.4a
+• Submit Date (Auto-generated):
+(b 1)1.4a

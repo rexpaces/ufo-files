@@ -1,0 +1,48 @@
+BRON
+70002,218
+Declassified by MG Richard A. Harrison.
+USCENTCOM Chief of Staffi
+Declassified on: 7 October 2025
+• Operations Center: 609 CAOC
+APPROVER
+• Rank: SSgt
+• Full Name(b)(3), 130b, (b)(6)
+• Unit: ISRD
+• Wing: 379 AEW
+• Phone Number
+• Email:
+(b)(6)
+(b)(6)
+• Service: Air Force
+• Operations Center: 609 CAOC
+INGEST
+• Rank:
+• Full Name:
+• Unit:
+• Wing:
+• Phone Number:
+• Email:
+• Service:
+• Operations Center:
+ACEQUIP
+ACEQUIP
+• Aireraft Callsign
+1.4a
+• Radar Name or Destination:
+• Radar Software Load or Mission Data:
+• Radar Warning Receiver (RWR) Name or Designator:
+• RWR Software Load or Mission Data:
+• MWS Name or Designator:
+• MWS Software Load or Mission Data:
+• IRCM Name or Designator:
+• IRCM Software Load or Mission Data:
+• ECM Name or Designator:
+• ECM Software Load or Mission Data:
+• CMD Name or Designator:
+• Chaff Designator:
+• Num Chaff or Cartridges:
+(b) (6)
+BOND 20-003,2139
+USCENTCOM MDR 25-0093 / JS-250710-TM8S
+Approved for Release to AARO
+10/20/25 003

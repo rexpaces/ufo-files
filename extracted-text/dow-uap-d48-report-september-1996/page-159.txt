@@ -1,0 +1,155 @@
+No.
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+WS
+IWS
+WS
+WS
+WS
+WS
+DOUBLE MARTINI
+WS
+BLUE GANDER
+WS (first Titan II)
+SILVER TOP
+WS
+WS
+WS
+WS
+WS
+IWS
+WS
+WS
+IWS
+TEN MEN
+WS
+AWFUL TIRED
+WS
+YOUNG BLOOD
+HALF MOON
+RAMP ROOSTER
+IWS
+DINNER PARTY
+MARES TAIL
+9/10/96
+Launch
+Date
+02/20/61
+03/03/61
+03/28/61
+03/31/61
+05/03/61
+05/23/61
+06/24/61
+07/20/61
+07/25/61
+08/03/61
+09/06/61
+09/07/61
+09/23/61
+09/28/61
+10/06/61
+10/24/61
+11/21/61
+11/29/61
+12/13/61
+12/15/61
+01/20/62
+01/29/62
+Vehicle
+Configuration
+I (J-13)
+|I (J-12)
+|I (J-14)
+|I (J-15)
+Response
+Mode
+4
+4
+4T
+Flight
+Phase
+2
+1
+2
+Rep.
+Cont.
+0
+0
+5
+5
+2
+2
+0
+I (SM-4)
+I (M-7)
+IL (SM-18)
+Ш (N-2)
+I (SM-34)
+2
+2
+2
+• A
+4
+2
+2.5
+2
+III
+150
+RTI

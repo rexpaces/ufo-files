@@ -1,0 +1,46 @@
+Declassified by MG Richard A. Harrison
+USCENTCOM Chief of Staff
+Declassified on: 16 March 2026
+FOUO / Privacy Act applies
+WAS CLEARED OFF TASKING AND RETURNED
+PORT IVO 39RVM 62011014AT 0012Z
+TO BASE (RTB)
+ISR ASSET UTILIZATION
+• Supported Unit: NAVCENT
+• Supported Operation: OPERATION C
+• Precoord Time: 24 HOURS
+• Precoord Effectiveness: SATISFACTORY
+WEATHER
+• Weather: EXPLAIN WEATHERS EFFECT ON THE MISSION or WEATHER WAS NOT A
+FACTOR
+EFFECTIVENESS
+• Tasker:
+• Intel Gap Filled?: No
+• Gentext: -
+Off Station
+• Time Off Station DTG: 170124:00ZJUL20
+• Total Time On Station: 20 hours 20 minutes
+GUARDCALL
+• GUARDCALL DTG: 160615:00ZJUL20
+• Aircraft Calisign:
+1.4a
+• Ground Station Callsig
+1.4a, 1.4g
+• Aircraft Location: 39RUN46l(1)1.pl(1)1.4a
+• Aircraft Heading: 131M
+• Aircraft Altitude: FL 180
+• Aircraft Airspeed: -
+• Number of Calls Noted from the Same Agency: 1
+• Guardcall Tone: Professional
+GENTEXT/GUARDCALL
+• Gentext: (
+AT 0615Z.
+1.4a
+WAS HAILED ON GUARD L
+(b)(1)1.4a, (b)(1)1.4g
+DEFENSE. ORDERS GIVEN: STANDARD CALL 1.4a RESPONDED WITH THE STANDARD
+RESPONSE. NO IMPACT TO MISSION
+3.50. (b/G)
+USCENTCOM MDR 26-0028
+Approved for Release to AARO - FOUO / PA applies
+03/16/26 000005

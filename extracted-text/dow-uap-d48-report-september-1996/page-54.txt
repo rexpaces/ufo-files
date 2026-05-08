@@ -1,0 +1,32 @@
+100
+Percent in 5-deg sector (%)
+10
+Atlas IAS Random-Attitude Failures through 280 sec
+Breakup q-alpha in deg-lb/t?
+no breakup
+20,000
+10,000
+5,000
+B = 100,000
+A = 3:40
+A ÷ 4.30
+- - A ÷ 4.75
+A ÷ 5.00
+1
+200000
+0.1
+0
+20
+40
+60
+80
+100
+120
+140
+Angle From Flight Path (deg)
+Figure 11. Atlas IIAS Simulation Results with B = 100,000
+160
+180
+9/10/96
+45
+RTI
