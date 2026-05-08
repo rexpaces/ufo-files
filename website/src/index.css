@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600;700&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -5,11 +7,16 @@
 html, body {
   margin: 0;
   padding: 0;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 body {
-  font-family: 'Georgia', 'Garamond', serif;
+  font-family: 'Crimson Text', Georgia, serif;
+  font-size: 18px;
   line-height: 1.6;
+  color: #1a1a1a;
+  background: #fcfcfc;
 }
 
 #root {
